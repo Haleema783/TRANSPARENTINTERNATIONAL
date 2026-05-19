@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://deep-blue-water-well.lovable.app/sitemap.xml
