@@ -506,12 +506,15 @@ export function Footer() {
           </form>
         </div>
       </div>
-      <div className="border-t border-white/10">
-        <div className="max-w-7xl mx-auto px-6 lg:px-10 py-6 flex flex-col sm:flex-row gap-3 items-center justify-between text-xs text-white/60">
-          <div>© {new Date().getFullYear()} Transparent International. All rights reserved.</div>
-          <div>Website Designed & Developed by <span className="text-primary font-semibold">Haleon Studio</span></div>
-        </div>
-      </div>
+      <div className="flex flex-col items-center text-center space-y-2">
+  <div>© {new Date().getFullYear()} Transparent International. All rights reserved.</div>
+  <div>
+    Website Designed & Developed by{" "}
+    <span className="text-primary font-semibold">
+      Haleon Studio | 03175612277
+    </span>
+  </div>
+</div>
     </footer>
   );
 }
